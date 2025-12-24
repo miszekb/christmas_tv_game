@@ -1,20 +1,80 @@
 {
     "questions": [
         {
-            "question": "Z obecnych tu osób ile urodziło się po 1990 roku?",
-            "answer": "Dwie."
+            "question": "Czy Michał miał kiedyś włosy do ramion?",
+            "answer": "Tak."
         },
         {
-            "question": "Z obecnych tu osób, ile ma imię zaczynające się na literę A?",
-            "answer": "Nie wiem."
+            "question": "Jakim autem jeździła Ciocia Beata przed Oplem?",
+            "answer": "Matiz."
         },
         {
-            "question": "Kto z nas mieszkał najdalej od miejsca, w którym się teraz znajdujemy?",
-            "answer": "Nie wiem."
+            "question": "Ile lat mama (Klementyna) pracuje w Pneumacie? (Można się pomylić o 3 lata.)",
+            "answer": "13 lat"
         },
         {
-            "question": "Z obecnych tu osób ile urodziło się po 1990 roku?",
-            "answer": "Nie wiem."
+            "question": "Ile aut od 1997 roku miał tata (Jarek)? (Można się pomylić o 1 auto.)",
+            "answer": "5 aut."
+        },
+        {
+            "question": "Od ilu lat Klema jest fanką Tokio Hotel? (Można się pomylić o 3 lata.)",
+            "answer": "20 lat."
+        },
+        {
+            "question": "Czy mama (Klementyna) była nad Morzem Adriatyckim w 2023 czy w 2025?",
+            "answer": "2025"
+        },
+        {
+            "question": "Jak nazywał się idol Klemy, który w 2003 roku zajął trzecie miejsce w finale niemieckiego Idola?",
+            "answer": "Daniel Kublbock"
+        },
+        {
+            "question": "Jak nazywa się ulubiony hiszpański piosenkarz mamy (Klementyny), który nagrał m.in. utwór „Bailando”?",
+            "answer": "Enrique Iglesias."
+        },
+        {
+            "question": "Czy Michał jada świeżą paprykę?",
+            "answer": "Tak."
+        },
+        {
+            "question": "Czy tata kiedykolwiek próbował kimchi?",
+            "answer": "Tak"
+        },
+        {
+            "question": "Ile lat Dagmara pracuje w TomTomie? (Można się pomylić o 1 rok.)",
+            "answer": "7"
+        },
+        {
+            "question": "Jakiego przedmiotu naucza mama Michała, Iwona?",
+            "answer": "Historii"
+        },
+        {
+            "question": "Ulubiona marka lodów Cioci Beaty to?",
+            "answer": "Grycan"
+        },
+        {
+            "question": "Jakiego warzywa tata Jarek nie zje w żadnej formie?",
+            "answer": "Burak"
+        },
+        {
+            "question": "Czy ciocia Beata miała kiedyś czarne włosy?",
+            "answer": "Nie"
+        },
+        {
+            "question": "W którym miesiącu jest najwięcej urodzin lub imienin obecnych tu osób?",
+            "answer": "We wrześniu"
+        },
+        {
+            "question": "Jak nazywa się miejscowość, w której mieszkają teściowe (Iwona i Jarek)?",
+            "answer": "Tresta"
+        },
+        {
+            "question": "Jak ma na imię najlepszy kolega Michała, który był jego świadkiem na ślubie?",
+            "answer": "Łukasz"
+        },
+        {
+            "question": "W którym roku byliśmy (oprócz Michała) na wyjeździe w Ciechocinku? (Można się pomylić o 3 lata.)",
+            "answer": "2017"
         }
     ]
 }
